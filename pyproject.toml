@@ -1,0 +1,10 @@
+[project]
+name = "tb-reader-service"
+version = "0.1.0"
+description = "Lightweight service to read TensorBoard event files and expose scalar data via API"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.128.0",
+    "uvicorn>=0.30.0",
+    "tensorboard>=2.14.0",
+]
